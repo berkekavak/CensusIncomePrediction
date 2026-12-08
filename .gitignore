@@ -1,0 +1,16 @@
+# data and credentials never belong in this repository
+data/
+*.csv
+*.jsonl
+*.parquet
+*.zip
+service_account.json
+*service-account*.json
+.env
+
+# local noise
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+~$*
